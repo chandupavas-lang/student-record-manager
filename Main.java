@@ -12,6 +12,9 @@ public class Main {
  System.out.println(s);
  }
 }
+static void deleteStudent(String name) {
+ students.remove(name);
+ System.out.println(name + " removed.");
 
  public static void main(String[] args) {
  System.out.println("Student Record Manager");
@@ -19,6 +22,8 @@ public class Main {
      addStudent("Bob");
  }
  viewStudents();
+ deleteStudent("Alice");
+
  
  
 }
