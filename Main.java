@@ -16,6 +16,11 @@ static void deleteStudent(String name) {
  students.remove(name);
  System.out.println(name + " removed.");
 
+ static void countStudents() {
+ System.out.println("Total students: " + students.size());
+}
+
+
  public static void main(String[] args) {
  System.out.println("Student Record Manager");
      addStudent("Alice");
@@ -23,6 +28,7 @@ static void deleteStudent(String name) {
  }
  viewStudents();
  deleteStudent("Alice");
+ countStudents();
 
  
  
