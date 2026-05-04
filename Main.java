@@ -18,8 +18,24 @@ static void deleteStudent(String name) {
 
  static void countStudents() {
  System.out.println("Total students: " + students.size());
-}
 
+}
+static void searchStudent(String name) {
+    for (String s : students) {
+        if (s.equalsIgnoreCase(name)) {  // ✅ case-insensitive
+            System.out.println(name + " found.");
+            return;
+        }
+    }
+    System.out.println(name + " not found.");
+}
+static void searchStudent(String name) {
+    for (String s : students) {
+        if (s.equalsIgnoreCase(name)) {  // ✅ case-insensitive
+            System.out.println(name + " found.");
+            return;
+        }
+    }
 
  public static void main(String[] args) {
  System.out.println("Student Record Manager");
@@ -29,6 +45,7 @@ static void deleteStudent(String name) {
  viewStudents();
  deleteStudent("Alice");
  countStudents();
+searchStudent("alice");
 
  
  
